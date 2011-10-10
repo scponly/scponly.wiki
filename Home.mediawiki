@@ -10,7 +10,6 @@ A typical usage of scponly is in creating a semi-public account not unlike the c
 * [[Features|Features And Capabilities]]
 * [[Scponly_wiki:Community_Portal|Community Portal (How To Help)]]
 * [[FAQ|FAQ - Frequently Asked Questions]]
-* [[Credits|scponly Credits]]
 * [[scponly Virtual Appliance]]
 == scponly offsite links ==
 * [https://lists.ccs.neu.edu/bin/listinfo/scponly Offsite Mailing List]
