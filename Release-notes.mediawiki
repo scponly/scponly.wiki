@@ -1,13 +1,6 @@
-
 __NOEDITSECTION__
 __NOTOC__
 Updates are listed in reverse chronological order below:
-
-==jun 2006 chrooted scponly cygwin HOWTO==
-
-[[scponly_cygwin_tutorial_index|Scponly Cygwin Tutorial]]
-
-by Roland Krystian Alberciak
 
 ==jan 2006 scponly 4.6 release==
 
