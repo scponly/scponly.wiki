@@ -1,0 +1,15 @@
+This describes how to start using a VMware Virtual Appliance that provides a ready to use installation of scponly (with chroot) based on Ubuntu.
+
+
+Wham bam thank you, maam, my questions are anwseerd!
+
+This is way more hpeflul than anything else Ive looked at.
+
+==License==
+Users are permitted to use the scponly Virtual Appliance for any use (educational, personal and commercial) that is allowed by the licenses of the contained components, notably Ubuntu and scponly.
+
+Users are permitted to use the scponly Virtual Appliance as the base for other Virtual Appliances.
+
+
+==Feedback==
+If you are using the scponly Virtual Appliance, please let me know, I would love to hear about it. If you have feedback or questions send them to randal at circularreasoning dot com
