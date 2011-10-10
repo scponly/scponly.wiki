@@ -180,7 +180,7 @@ drwxr-xr-x    0 123      111            96 Jun 10 11:05 ..
 sftp> rm boo
 </pre>
 
-You need libnss_files.so.2. See [[#Chroot and CentOS 5.x|Chroot and CentOS 5.x]].
+You need libnss_files.so.2. See the next section:
 
 ==Chroot and CentOS 5.x==
 
