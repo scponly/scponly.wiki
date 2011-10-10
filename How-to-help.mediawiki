@@ -8,9 +8,9 @@ However, only sanctioned developers may check code into this repository.  Please
 Any/All contributions result in accredation in the [[Credits]] page.
 
 === Current Active developers ===
-* Joe Boyle
 * Kaleb Pederson (kibab at icehouse.net)
 * Roland Krystian Alberciak
+* Joe Boyle (joe at sublimation dawt org)
 
 Active developers have readwrite access to the CVS source repository as well as readwrite access to restricted pages on the wiki.  
 
