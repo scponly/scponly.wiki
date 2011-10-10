@@ -4,12 +4,3 @@ MD5 (scponly-4.8.tgz) = 139ac9abd7f3b8dbc5c5520745318f8a
 
 [https://sourceforge.net/project/showfiles.php?group_id=155849 Download available on sourceforge]
 
-
-
-Checkout development version:
-
-cvs -d:pserver:anonymous@scponly.cvs.sourceforge.net:/cvsroot/scponly login
-
-<Enter>
-
-cvs -z3 -d:pserver:anonymous@scponly.cvs.sourceforge.net:/cvsroot/scponly co -P scponly
