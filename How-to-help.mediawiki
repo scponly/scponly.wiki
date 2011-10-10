@@ -1,0 +1,22 @@
+__NOEDITSECTION__
+=== How to contribute ===
+
+If you would like to contribute code to scponly, feel free to sign out the code from  [http://sourceforge.net/cvs/?group_id=155849 the scponly project CVS page on sourceforge.net].  
+
+However, only sanctioned developers may check code into this repository.  Please submit patches to the [https://lists.ccs.neu.edu/bin/listinfo/scponly mailing list] for consideration.  Readwrite access is invitational based on contributing patches to the mailing list and/or editing this wiki.    
+
+Any/All contributions result in accredation in the [[Credits]] page.
+
+=== Current Active developers ===
+* Joe Boyle
+* Kaleb Pederson (kibab at icehouse.net)
+* Roland Krystian Alberciak
+
+Active developers have readwrite access to the CVS source repository as well as readwrite access to restricted pages on the wiki.  
+
+=== How to contribute if you ARE a developer ===
+
+Please use the following pages to track outstanding development work on scponly:
+* [[Current_events|Scponly Project Activity]]
+
+Also, please refer to the [[Guidelines|wiki guidelines]] when editing pages.
