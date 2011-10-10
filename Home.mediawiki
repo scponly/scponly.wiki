@@ -1,0 +1,25 @@
+== What is scponly? ==
+scponly is an alternative 'shell' (of sorts) for system administrators who would like to provide access to remote users to both read and write local files without providing any remote execution priviledges. Functionally, it is best described as a wrapper to the tried and true ssh suite of applications.
+
+A typical usage of scponly is in creating a semi-public account not unlike the concept of anonymous login for ftp. This allows an administrator to share files in the same way an anon ftp setup would, only employing all the protection that ssh provides. This is especially significant if you consider that ftp authentications traverse public networks in a plaintext format.
+
+== Site Sections ==
+* [[Download]]
+* [[Install|Installation Instructions]]
+* [[Release Notes|Release Notes And Change History]]
+* [[Features|Features And Capabilities]]
+* [[Scponly_wiki:Community_Portal|Community Portal (How To Help)]]
+* [[FAQ|FAQ - Frequently Asked Questions]]
+* [[Credits|scponly Credits]]
+* [[scponly Virtual Appliance]]
+== scponly offsite links ==
+* [https://lists.ccs.neu.edu/bin/listinfo/scponly Offsite Mailing List]
+* [https://sourceforge.net/projects/scponly/ scponly SourceForge page]
+* [http://scponly.cvs.sourceforge.net/scponly/scponly/ scponly CVS Browse]
+
+== Offsite links ==
+* [http://pizzashack.org/rssh/ Derek Martin's Restricted Shell rssh].
+* [http://singe.rucus.net/blog/archives/378-Linux-SSH-Jail-with-pam_chroot.html Linux SSH Jail with pam_chroot]
+* [http://olivier.sessink.nl/jailkit/ Jailkit - chroot jail utilities]
+* [http://www.floc.net/makejail/ Makejail - creating and updating a chroot jail with short configuration files]
+* [http://www.jmcresearch.com/projects/jail/howto.html Jail install HOWTO]
