@@ -8,7 +8,7 @@ A typical usage of scponly is in creating a semi-public account not unlike the c
 * [[Install|Installation Instructions]]
 * [[Release Notes|Release Notes And Change History]]
 * [[Features|Features And Capabilities]]
-* [[Scponly_wiki:Community_Portal|Community Portal (How To Help)]]
+* [[How To Help]]
 * [[FAQ|FAQ - Frequently Asked Questions]]
 * [[scponly Virtual Appliance]]
 == scponly offsite links ==
