@@ -102,6 +102,36 @@ There are more options to choose this way, look inside the Makefile to get an ov
 
 Note that if you are upgrading scponly and get 'lost connection' when trying to transfer a file, you may need to recompile scponly with the --enable-scp-compat flag, which is now ''disabled'' by default in versions 4.2 and later.
 
+==Chroot and Ubuntu 11.10==
+
+Installing 4.8-4.1 from Ubuntu fails to recognize that libnss is a dependency. So after setting up the first scponly account, as root (which you can get to with "sudo -i", or prepend sudo to each command if you prefer):
+
+<pre>
+cd /usr/share/doc/scponly/setup_chroot/
+gunzip setup_chroot.sh.gz
+chmod 755 setup_chroot.sh
+./setup_chroot.sh
+</pre>
+
+Everything was correct except for the missing libnss libraries. The result was disconnections right after authorization, when the sftp-server was started, with the message 
+
+<pre>
+sshd[xxxx]: Received disconnect from xx.xx.xx.xx: 11: disconnected by user
+</pre>
+
+This was cured by (with "scponly" here as the user's directory):
+
+<pre>
+apt-get install libnss3-dev
+cp /lib/x86_64-linux-gnu/libnss_compat.so.2 /home/scponly/lib/x86_64-linux-gnu
+cp /lib/x86_64-linux-gnu/libnss_files.so.2 /home/scponly/lib/x86_64-linux-gnu
+chmod 755 /home/scponly/lib/x86_64-linux-gnu/*
+</pre>
+
+If you're running a 32-bit version the library locations will differ.
+
+In all likelihood this was more than necessary (probably the dev deb isn't needed just libnss3, perhaps libnss_compat.so.2 isn't needed, and the chmod was done to match the perms on the lib files put there by the script). I leave it to the next person to whittle this down, since I'm happy with the results. All of the other Debian bugs in the next section have been addressed in the Ubuntu version. If you follow the bug link in the next section, you'll see that Debian is now dropping scponly, which is unfortunate.
+
 ==Chroot and Debian==
 
 Here are instructions to use chrooted scponly on Debian lenny (at the time of writing, scponly is at version 4.6-1.1). You should not have the chrooted user account or his home directory created yet. Let's say you've just installed scponly with <tt>"apt-get install scponly"</tt>. First enable the chrooted version:
